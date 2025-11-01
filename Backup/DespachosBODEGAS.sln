@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "DespachosBODEGAS", "DespachosBODEGAS\DespachosBODEGAS.vbproj", "{B929E555-B365-4353-8BCE-FA5438DACBCE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B929E555-B365-4353-8BCE-FA5438DACBCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B929E555-B365-4353-8BCE-FA5438DACBCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B929E555-B365-4353-8BCE-FA5438DACBCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B929E555-B365-4353-8BCE-FA5438DACBCE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

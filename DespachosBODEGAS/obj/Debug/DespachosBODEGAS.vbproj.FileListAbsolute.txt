@@ -1,0 +1,95 @@
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe.config
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.ResolveComReference.cache
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.pdb
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.xml
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.GenerateResource.Cache
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.exe
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.xml
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.pdb
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe.manifest
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.application
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormPrincipal.resources
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormComprometidos.resources
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormPesoyVolumen.resources
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormSurtir.resources
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.Resources.resources
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.exe.manifest
+C:\Users\Isai\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.application
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe.config
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe.manifest
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.application
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.pdb
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.xml
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.ResolveComReference.cache
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormPrincipal.resources
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormComprometidos.resources
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormPesoyVolumen.resources
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormSurtir.resources
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.Resources.resources
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.GenerateResource.Cache
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.exe.manifest
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.application
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.exe
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.xml
+C:\Users\RESPALDO\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.pdb
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe.config
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe.manifest
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.application
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.pdb
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.xml
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.xml
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.ResolveComReference.cache
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormPrincipal.resources
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormComprometidos.resources
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormPesoyVolumen.resources
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormSurtir.resources
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBodegas.Resources.resources
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.GenerateResource.cache
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.CoreCompileInputs.cache
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.exe.manifest
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.application
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.CopyComplete
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.exe
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.xml
+C:\Users\DesarrolloOne\Documents\Visual Studio 2008\Projects\DespachosBODEGAS\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.pdb
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe.config
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe.manifest
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.application
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.exe
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.pdb
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\DespachosBODEGAS.xml
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\Microsoft.SqlServer.Server.dll
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\System.Data.SqlClient.dll
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\Microsoft.SqlServer.Server.pdb
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\Microsoft.SqlServer.Server.xml
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.xml
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\bin\Debug\System.Data.SqlClient.xml
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.AssemblyReference.cache
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.SuggestedBindingRedirects.cache
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.ResolveComReference.cache
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormPrincipal.resources
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormComprometidos.resources
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormPesoyVolumen.resources
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBodegas.FormSurtir.resources
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBodegas.Resources.resources
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.GenerateResource.cache
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.CoreCompileInputs.cache
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.exe.manifest
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.application
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.vbproj.CopyComplete
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.exe
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.xml
+C:\Users\YAIR\Downloads\DespachosBODEGAS bueno\DespachosBODEGAS\obj\Debug\DespachosBODEGAS.pdb

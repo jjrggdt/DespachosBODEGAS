@@ -1,0 +1,640 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="SBO_BOTASADataSet" targetNamespace="http://tempuri.org/SBO_BOTASADataSet.xsd" xmlns:mstns="http://tempuri.org/SBO_BOTASADataSet.xsd" xmlns="http://tempuri.org/SBO_BOTASADataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="MySettings" AppSettingsPropertyName="SBO_BOTASAConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="SBO_BOTASAConnectionString (MySettings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.DespachosBodegas.My.MySettings.GlobalReference.Default.SBO_BOTASAConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_entregaspedidosTableAdapter" GeneratorDataComponentClassName="vw_entregaspedidosTableAdapter" Name="vw_entregaspedidos" UserDataComponentName="vw_entregaspedidosTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SBO_BOTASAConnectionString (MySettings)" DbObjectName="SBO_BOTASA.dbo.vw_entregaspedidos" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT DocDate, DocEntry, DocNum, CardCode, CardName, Bultos FROM dbo.vw_entregaspedidos order by DocNum</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="DocDate" DataSetColumn="DocDate" />
+              <Mapping SourceColumn="DocEntry" DataSetColumn="DocEntry" />
+              <Mapping SourceColumn="DocNum" DataSetColumn="DocNum" />
+              <Mapping SourceColumn="CardCode" DataSetColumn="CardCode" />
+              <Mapping SourceColumn="CardName" DataSetColumn="CardName" />
+              <Mapping SourceColumn="Bultos" DataSetColumn="Bultos" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_entregasnotasdeingresoTableAdapter" GeneratorDataComponentClassName="vw_entregasnotasdeingresoTableAdapter" Name="vw_entregasnotasdeingreso" UserDataComponentName="vw_entregasnotasdeingresoTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SBO_BOTASAConnectionString (MySettings)" DbObjectName="SBO_BOTASA.dbo.vw_entregasnotasdeingreso" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        DocDate, DocEntry, DocNum, CardCode, CardName, U_puerta, Bultos, Surtido
+FROM            vw_entregasnotasdeingreso order by DocNum</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="DocDate" DataSetColumn="DocDate" />
+              <Mapping SourceColumn="DocEntry" DataSetColumn="DocEntry" />
+              <Mapping SourceColumn="DocNum" DataSetColumn="DocNum" />
+              <Mapping SourceColumn="CardCode" DataSetColumn="CardCode" />
+              <Mapping SourceColumn="CardName" DataSetColumn="CardName" />
+              <Mapping SourceColumn="U_puerta" DataSetColumn="U_puerta" />
+              <Mapping SourceColumn="Bultos" DataSetColumn="Bultos" />
+              <Mapping SourceColumn="Surtido" DataSetColumn="Surtido" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_entregasingresopedidosTableAdapter" GeneratorDataComponentClassName="vw_entregasingresopedidosTableAdapter" Name="vw_entregasingresopedidos" UserDataComponentName="vw_entregasingresopedidosTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SBO_BOTASAConnectionString (MySettings)" DbObjectName="SBO_BOTASA.dbo.vw_entregasingresopedidos" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        DocEntry, LineNum, ItemCode, Dscription, Quantity, Existencia, LineStatus, Surtido, u_cempaque, u_punitario, u_dpromocion, u_apromocion, price, u_pmanual, 
+                         u_promocionsn,iscommited
+FROM            vw_entregasingresopedidos where docentry=@Param1 order by itemcode</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param1" ColumnName="DocEntry" DataSourceName="SBO_BOTASA.dbo.vw_entregasingresopedidos" DataTypeServer="int" DbType="Int32" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="Int" Scale="0" Size="4" SourceColumn="DocEntry" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="DocEntry" DataSetColumn="DocEntry" />
+              <Mapping SourceColumn="LineNum" DataSetColumn="LineNum" />
+              <Mapping SourceColumn="ItemCode" DataSetColumn="ItemCode" />
+              <Mapping SourceColumn="Dscription" DataSetColumn="Dscription" />
+              <Mapping SourceColumn="Quantity" DataSetColumn="Quantity" />
+              <Mapping SourceColumn="Existencia" DataSetColumn="Existencia" />
+              <Mapping SourceColumn="LineStatus" DataSetColumn="LineStatus" />
+              <Mapping SourceColumn="Surtido" DataSetColumn="Surtido" />
+              <Mapping SourceColumn="u_cempaque" DataSetColumn="u_cempaque" />
+              <Mapping SourceColumn="u_punitario" DataSetColumn="u_punitario" />
+              <Mapping SourceColumn="u_dpromocion" DataSetColumn="u_dpromocion" />
+              <Mapping SourceColumn="u_apromocion" DataSetColumn="u_apromocion" />
+              <Mapping SourceColumn="price" DataSetColumn="price" />
+              <Mapping SourceColumn="u_pmanual" DataSetColumn="u_pmanual" />
+              <Mapping SourceColumn="u_promocionsn" DataSetColumn="u_promocionsn" />
+              <Mapping SourceColumn="iscommited" DataSetColumn="iscommited" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_entregaspartidasabiertasTableAdapter" GeneratorDataComponentClassName="vw_entregaspartidasabiertasTableAdapter" Name="vw_entregaspartidasabiertas" UserDataComponentName="vw_entregaspartidasabiertasTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SBO_BOTASAConnectionString (MySettings)" DbObjectName="SBO_BOTASA.dbo.vw_entregaspartidasabiertas" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Dscription, DocNum, CardCode, CardName, ItemCode, Quantity, OpenQty
+FROM            vw_entregaspartidasabiertas where itemcode=@Param1</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Param1" ColumnName="ItemCode" DataSourceName="SBO_BOTASA.dbo.vw_entregaspartidasabiertas" DataTypeServer="nvarchar(20)" DbType="String" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="NVarChar" Scale="0" Size="20" SourceColumn="ItemCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Dscription" DataSetColumn="Dscription" />
+              <Mapping SourceColumn="DocNum" DataSetColumn="DocNum" />
+              <Mapping SourceColumn="CardCode" DataSetColumn="CardCode" />
+              <Mapping SourceColumn="CardName" DataSetColumn="CardName" />
+              <Mapping SourceColumn="ItemCode" DataSetColumn="ItemCode" />
+              <Mapping SourceColumn="Quantity" DataSetColumn="Quantity" />
+              <Mapping SourceColumn="OpenQty" DataSetColumn="OpenQty" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_entregaslotesdisponiblesTableAdapter" GeneratorDataComponentClassName="vw_entregaslotesdisponiblesTableAdapter" Name="vw_entregaslotesdisponibles" UserDataComponentName="vw_entregaslotesdisponiblesTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SBO_BOTASAConnectionString (MySettings)" DbObjectName="SBO_BOTASA.dbo.vw_entregaslotesdisponibles" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        Codigo, Descripcion, Lote, Cantidad, FechaVencimiento, FechaIngreso,dias FROM            vw_entregaslotesdisponibles where codigo=@Param1 order by FechaVencimiento</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="Param1" ColumnName="Codigo" DataSourceName="SBO_BOTASA.dbo.vw_entregaslotesdisponibles" DataTypeServer="nvarchar(20)" DbType="String" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="NVarChar" Scale="0" Size="20" SourceColumn="Codigo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Codigo" DataSetColumn="Codigo" />
+              <Mapping SourceColumn="Descripcion" DataSetColumn="Descripcion" />
+              <Mapping SourceColumn="Lote" DataSetColumn="Lote" />
+              <Mapping SourceColumn="Cantidad" DataSetColumn="Cantidad" />
+              <Mapping SourceColumn="FechaVencimiento" DataSetColumn="FechaVencimiento" />
+              <Mapping SourceColumn="FechaIngreso" DataSetColumn="FechaIngreso" />
+              <Mapping SourceColumn="dias" DataSetColumn="dias" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_entregasdevolucionesTableAdapter" GeneratorDataComponentClassName="vw_entregasdevolucionesTableAdapter" Name="vw_entregasdevoluciones" UserDataComponentName="vw_entregasdevolucionesTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SBO_BOTASAConnectionString (MySettings)" DbObjectName="SBO_BOTASA.dbo.vw_entregasdevoluciones" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        DocEntry, Ubicacion, Quantity, ItemCode, Dscription, Existencia, Devuelto, PorDevolver, u_baseentry, LineNum, LineStatus, baseline
+FROM            vw_entregasdevoluciones
+WHERE        (u_baseentry = @Param1)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Param1" ColumnName="u_baseentry" DataSourceName="SBO_BOTASA.dbo.vw_entregasdevoluciones" DataTypeServer="int" DbType="Int32" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="Int" Scale="0" Size="4" SourceColumn="u_baseentry" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="DocEntry" DataSetColumn="DocEntry" />
+              <Mapping SourceColumn="Ubicacion" DataSetColumn="Ubicacion" />
+              <Mapping SourceColumn="Quantity" DataSetColumn="Quantity" />
+              <Mapping SourceColumn="ItemCode" DataSetColumn="ItemCode" />
+              <Mapping SourceColumn="Dscription" DataSetColumn="Dscription" />
+              <Mapping SourceColumn="Existencia" DataSetColumn="Existencia" />
+              <Mapping SourceColumn="Devuelto" DataSetColumn="Devuelto" />
+              <Mapping SourceColumn="PorDevolver" DataSetColumn="PorDevolver" />
+              <Mapping SourceColumn="u_baseentry" DataSetColumn="u_baseentry" />
+              <Mapping SourceColumn="LineNum" DataSetColumn="LineNum" />
+              <Mapping SourceColumn="LineStatus" DataSetColumn="LineStatus" />
+              <Mapping SourceColumn="baseline" DataSetColumn="baseline" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_entregasoitmTableAdapter" GeneratorDataComponentClassName="vw_entregasoitmTableAdapter" Name="vw_entregasoitm" UserDataComponentName="vw_entregasoitmTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SBO_BOTASAConnectionString (MySettings)" DbObjectName="SBO_BOTASA.dbo.vw_entregasoitm" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        ItemCode, ItemName, PurpackUn, BuyUnitMsr, Bvolume, BWeight1, Cardcode, LstEvlPric, cuenta, Proveedor, BatchNum, Quantity, expdate
+FROM            vw_entregasoitm</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="ItemCode" DataSetColumn="ItemCode" />
+              <Mapping SourceColumn="ItemName" DataSetColumn="ItemName" />
+              <Mapping SourceColumn="PurpackUn" DataSetColumn="PurpackUn" />
+              <Mapping SourceColumn="BuyUnitMsr" DataSetColumn="BuyUnitMsr" />
+              <Mapping SourceColumn="Bvolume" DataSetColumn="Bvolume" />
+              <Mapping SourceColumn="BWeight1" DataSetColumn="BWeight1" />
+              <Mapping SourceColumn="Cardcode" DataSetColumn="Cardcode" />
+              <Mapping SourceColumn="LstEvlPric" DataSetColumn="LstEvlPric" />
+              <Mapping SourceColumn="cuenta" DataSetColumn="cuenta" />
+              <Mapping SourceColumn="Proveedor" DataSetColumn="Proveedor" />
+              <Mapping SourceColumn="BatchNum" DataSetColumn="BatchNum" />
+              <Mapping SourceColumn="Quantity" DataSetColumn="Quantity" />
+              <Mapping SourceColumn="expdate" DataSetColumn="expdate" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="vw_entradaspesovolumenTableAdapter" GeneratorDataComponentClassName="vw_entradaspesovolumenTableAdapter" Name="vw_entradaspesovolumen" UserDataComponentName="vw_entradaspesovolumenTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SBO_BOTASAConnectionString (MySettings)" DbObjectName="SBO_MAYOREO.dbo.vw_entradaspesovolumen" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT        DocDate, DocEntry, DocNum, CardCode, CardName, U_puerta, peso, volumen, Bultos, Surtido, Importe 
+FROM            vw_entradaspesovolumen
+WHERE        (U_puerta = @Param1)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="Param1" ColumnName="U_puerta" DataSourceName="SBO_MAYOREO.dbo.vw_entradaspesovolumen" DataTypeServer="nvarchar(2)" DbType="String" Direction="Input" ParameterName="@Param1" Precision="0" ProviderType="NVarChar" Scale="0" Size="2" SourceColumn="U_puerta" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="DocDate" DataSetColumn="DocDate" />
+              <Mapping SourceColumn="DocEntry" DataSetColumn="DocEntry" />
+              <Mapping SourceColumn="DocNum" DataSetColumn="DocNum" />
+              <Mapping SourceColumn="CardCode" DataSetColumn="CardCode" />
+              <Mapping SourceColumn="CardName" DataSetColumn="CardName" />
+              <Mapping SourceColumn="U_puerta" DataSetColumn="U_puerta" />
+              <Mapping SourceColumn="peso" DataSetColumn="peso" />
+              <Mapping SourceColumn="volumen" DataSetColumn="volumen" />
+              <Mapping SourceColumn="Bultos" DataSetColumn="Bultos" />
+              <Mapping SourceColumn="Surtido" DataSetColumn="Surtido" />
+              <Mapping SourceColumn="Importe" DataSetColumn="Importe" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="@DID08TableAdapter" GeneratorDataComponentClassName="_DID08TableAdapter" Name="@DID08" UserDataComponentName="@DID08TableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="SBO_BOTASAConnectionString (MySettings)" DbObjectName="SBO_BOTASA.dbo.[@DID08]" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <DeleteCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>DELETE FROM [@DID08] WHERE (([code] = @Original_code))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_code" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="code" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </DeleteCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>select code from [@DID08]</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+                <UpdateCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>UPDATE [@DID08] SET [code] = @code WHERE (([code] = @Original_code));
+SELECT Code FROM [@DID08] WHERE (Code = @Code)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@code" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="code" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="@Original_code" Precision="0" ProviderType="NVarChar" Scale="0" Size="0" SourceColumn="code" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="Code" ColumnName="Code" DataSourceName="SBO_BOTASA.dbo.[@DID08]" DataTypeServer="nvarchar(8)" DbType="String" Direction="Input" ParameterName="@Code" Precision="0" ProviderType="NVarChar" Scale="0" Size="8" SourceColumn="Code" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </UpdateCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="code" DataSetColumn="code" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="SBO_BOTASADataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="SBO_BOTASADataSet" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="SBO_BOTASADataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="vw_entregaspedidos" msprop:Generator_RowEvHandlerName="vw_entregaspedidosRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_entregaspedidosRowDeleted" msprop:Generator_RowDeletingName="vw_entregaspedidosRowDeleting" msprop:Generator_RowEvArgName="vw_entregaspedidosRowChangeEvent" msprop:Generator_RowChangedName="vw_entregaspedidosRowChanged" msprop:Generator_TablePropName="vw_entregaspedidos" msprop:Generator_UserTableName="vw_entregaspedidos" msprop:Generator_RowChangingName="vw_entregaspedidosRowChanging" msprop:Generator_RowClassName="vw_entregaspedidosRow" msprop:Generator_TableClassName="vw_entregaspedidosDataTable" msprop:Generator_TableVarName="tablevw_entregaspedidos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DocDate" msprop:Generator_ColumnPropNameInTable="DocDateColumn" msprop:Generator_ColumnPropNameInRow="DocDate" msprop:Generator_UserColumnName="DocDate" msprop:Generator_ColumnVarNameInTable="columnDocDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="DocEntry" msprop:Generator_ColumnPropNameInTable="DocEntryColumn" msprop:Generator_ColumnPropNameInRow="DocEntry" msprop:Generator_UserColumnName="DocEntry" msprop:Generator_ColumnVarNameInTable="columnDocEntry" type="xs:int" />
+              <xs:element name="DocNum" msprop:Generator_ColumnPropNameInTable="DocNumColumn" msprop:Generator_ColumnPropNameInRow="DocNum" msprop:Generator_UserColumnName="DocNum" msprop:Generator_ColumnVarNameInTable="columnDocNum" type="xs:int" />
+              <xs:element name="CardCode" msprop:Generator_ColumnPropNameInTable="CardCodeColumn" msprop:Generator_ColumnPropNameInRow="CardCode" msprop:Generator_UserColumnName="CardCode" msprop:Generator_ColumnVarNameInTable="columnCardCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CardName" msprop:Generator_ColumnPropNameInTable="CardNameColumn" msprop:Generator_ColumnPropNameInRow="CardName" msprop:Generator_UserColumnName="CardName" msprop:Generator_ColumnVarNameInTable="columnCardName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Bultos" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="BultosColumn" msprop:Generator_ColumnPropNameInRow="Bultos" msprop:Generator_UserColumnName="Bultos" msprop:Generator_ColumnVarNameInTable="columnBultos" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_entregasnotasdeingreso" msprop:Generator_RowEvHandlerName="vw_entregasnotasdeingresoRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_entregasnotasdeingresoRowDeleted" msprop:Generator_RowDeletingName="vw_entregasnotasdeingresoRowDeleting" msprop:Generator_RowEvArgName="vw_entregasnotasdeingresoRowChangeEvent" msprop:Generator_RowChangedName="vw_entregasnotasdeingresoRowChanged" msprop:Generator_TablePropName="vw_entregasnotasdeingreso" msprop:Generator_UserTableName="vw_entregasnotasdeingreso" msprop:Generator_RowChangingName="vw_entregasnotasdeingresoRowChanging" msprop:Generator_RowClassName="vw_entregasnotasdeingresoRow" msprop:Generator_TableClassName="vw_entregasnotasdeingresoDataTable" msprop:Generator_TableVarName="tablevw_entregasnotasdeingreso">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DocDate" msprop:Generator_UserColumnName="DocDate" msprop:Generator_ColumnPropNameInTable="DocDateColumn" msprop:Generator_ColumnPropNameInRow="DocDate" msprop:Generator_ColumnVarNameInTable="columnDocDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="DocEntry" msprop:Generator_UserColumnName="DocEntry" msprop:Generator_ColumnPropNameInTable="DocEntryColumn" msprop:Generator_ColumnPropNameInRow="DocEntry" msprop:Generator_ColumnVarNameInTable="columnDocEntry" type="xs:int" />
+              <xs:element name="DocNum" msprop:Generator_UserColumnName="DocNum" msprop:Generator_ColumnPropNameInTable="DocNumColumn" msprop:Generator_ColumnPropNameInRow="DocNum" msprop:Generator_ColumnVarNameInTable="columnDocNum" type="xs:int" />
+              <xs:element name="CardCode" msprop:Generator_UserColumnName="CardCode" msprop:Generator_ColumnPropNameInTable="CardCodeColumn" msprop:Generator_ColumnPropNameInRow="CardCode" msprop:Generator_ColumnVarNameInTable="columnCardCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CardName" msprop:Generator_UserColumnName="CardName" msprop:Generator_ColumnPropNameInTable="CardNameColumn" msprop:Generator_ColumnPropNameInRow="CardName" msprop:Generator_ColumnVarNameInTable="columnCardName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="U_puerta" msprop:Generator_UserColumnName="U_puerta" msprop:Generator_ColumnPropNameInTable="U_puertaColumn" msprop:Generator_ColumnPropNameInRow="U_puerta" msprop:Generator_ColumnVarNameInTable="columnU_puerta" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Bultos" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Bultos" msprop:Generator_ColumnPropNameInTable="BultosColumn" msprop:Generator_ColumnPropNameInRow="Bultos" msprop:Generator_ColumnVarNameInTable="columnBultos" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Surtido" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Surtido" msprop:Generator_ColumnPropNameInTable="SurtidoColumn" msprop:Generator_ColumnPropNameInRow="Surtido" msprop:Generator_ColumnVarNameInTable="columnSurtido" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_entregasingresopedidos" msprop:Generator_RowEvHandlerName="vw_entregasingresopedidosRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_entregasingresopedidosRowDeleted" msprop:Generator_RowDeletingName="vw_entregasingresopedidosRowDeleting" msprop:Generator_RowEvArgName="vw_entregasingresopedidosRowChangeEvent" msprop:Generator_RowChangedName="vw_entregasingresopedidosRowChanged" msprop:Generator_TablePropName="vw_entregasingresopedidos" msprop:Generator_UserTableName="vw_entregasingresopedidos" msprop:Generator_RowChangingName="vw_entregasingresopedidosRowChanging" msprop:Generator_RowClassName="vw_entregasingresopedidosRow" msprop:Generator_TableClassName="vw_entregasingresopedidosDataTable" msprop:Generator_TableVarName="tablevw_entregasingresopedidos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DocEntry" msprop:Generator_ColumnPropNameInTable="DocEntryColumn" msprop:Generator_ColumnPropNameInRow="DocEntry" msprop:Generator_UserColumnName="DocEntry" msprop:Generator_ColumnVarNameInTable="columnDocEntry" type="xs:int" />
+              <xs:element name="LineNum" msprop:Generator_ColumnPropNameInTable="LineNumColumn" msprop:Generator_ColumnPropNameInRow="LineNum" msprop:Generator_UserColumnName="LineNum" msprop:Generator_ColumnVarNameInTable="columnLineNum" type="xs:int" />
+              <xs:element name="ItemCode" msprop:Generator_ColumnPropNameInTable="ItemCodeColumn" msprop:Generator_ColumnPropNameInRow="ItemCode" msprop:Generator_UserColumnName="ItemCode" msprop:Generator_ColumnVarNameInTable="columnItemCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Dscription" msprop:Generator_ColumnPropNameInTable="DscriptionColumn" msprop:Generator_ColumnPropNameInRow="Dscription" msprop:Generator_UserColumnName="Dscription" msprop:Generator_ColumnVarNameInTable="columnDscription" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_UserColumnName="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Existencia" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="ExistenciaColumn" msprop:Generator_ColumnPropNameInRow="Existencia" msprop:Generator_UserColumnName="Existencia" msprop:Generator_ColumnVarNameInTable="columnExistencia" type="xs:decimal" minOccurs="0" />
+              <xs:element name="LineStatus" msprop:Generator_ColumnPropNameInTable="LineStatusColumn" msprop:Generator_ColumnPropNameInRow="LineStatus" msprop:Generator_UserColumnName="LineStatus" msprop:Generator_ColumnVarNameInTable="columnLineStatus" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Surtido" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="SurtidoColumn" msprop:Generator_ColumnPropNameInRow="Surtido" msprop:Generator_UserColumnName="Surtido" msprop:Generator_ColumnVarNameInTable="columnSurtido" type="xs:decimal" minOccurs="0" />
+              <xs:element name="u_cempaque" msprop:Generator_ColumnPropNameInTable="u_cempaqueColumn" msprop:Generator_ColumnPropNameInRow="u_cempaque" msprop:Generator_UserColumnName="u_cempaque" msprop:Generator_ColumnVarNameInTable="columnu_cempaque" type="xs:decimal" minOccurs="0" />
+              <xs:element name="u_punitario" msprop:Generator_ColumnPropNameInTable="u_punitarioColumn" msprop:Generator_ColumnPropNameInRow="u_punitario" msprop:Generator_UserColumnName="u_punitario" msprop:Generator_ColumnVarNameInTable="columnu_punitario" type="xs:decimal" minOccurs="0" />
+              <xs:element name="u_dpromocion" msprop:Generator_ColumnPropNameInTable="u_dpromocionColumn" msprop:Generator_ColumnPropNameInRow="u_dpromocion" msprop:Generator_UserColumnName="u_dpromocion" msprop:Generator_ColumnVarNameInTable="columnu_dpromocion" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="u_apromocion" msprop:Generator_ColumnPropNameInTable="u_apromocionColumn" msprop:Generator_ColumnPropNameInRow="u_apromocion" msprop:Generator_UserColumnName="u_apromocion" msprop:Generator_ColumnVarNameInTable="columnu_apromocion" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="price" msprop:Generator_ColumnPropNameInTable="priceColumn" msprop:Generator_ColumnPropNameInRow="price" msprop:Generator_UserColumnName="price" msprop:Generator_ColumnVarNameInTable="columnprice" type="xs:decimal" minOccurs="0" />
+              <xs:element name="u_pmanual" msprop:Generator_ColumnPropNameInTable="u_pmanualColumn" msprop:Generator_ColumnPropNameInRow="u_pmanual" msprop:Generator_UserColumnName="u_pmanual" msprop:Generator_ColumnVarNameInTable="columnu_pmanual" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="u_promocionsn" msprop:Generator_ColumnPropNameInTable="u_promocionsnColumn" msprop:Generator_ColumnPropNameInRow="u_promocionsn" msprop:Generator_UserColumnName="u_promocionsn" msprop:Generator_ColumnVarNameInTable="columnu_promocionsn" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="iscommited" msprop:Generator_ColumnPropNameInTable="iscommitedColumn" msprop:Generator_ColumnPropNameInRow="iscommited" msprop:Generator_UserColumnName="iscommited" msprop:Generator_ColumnVarNameInTable="columniscommited" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_entregaspartidasabiertas" msprop:Generator_RowEvHandlerName="vw_entregaspartidasabiertasRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_entregaspartidasabiertasRowDeleted" msprop:Generator_RowDeletingName="vw_entregaspartidasabiertasRowDeleting" msprop:Generator_RowEvArgName="vw_entregaspartidasabiertasRowChangeEvent" msprop:Generator_RowChangedName="vw_entregaspartidasabiertasRowChanged" msprop:Generator_TablePropName="vw_entregaspartidasabiertas" msprop:Generator_UserTableName="vw_entregaspartidasabiertas" msprop:Generator_RowChangingName="vw_entregaspartidasabiertasRowChanging" msprop:Generator_RowClassName="vw_entregaspartidasabiertasRow" msprop:Generator_TableClassName="vw_entregaspartidasabiertasDataTable" msprop:Generator_TableVarName="tablevw_entregaspartidasabiertas">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Dscription" msprop:Generator_UserColumnName="Dscription" msprop:Generator_ColumnPropNameInTable="DscriptionColumn" msprop:Generator_ColumnPropNameInRow="Dscription" msprop:Generator_ColumnVarNameInTable="columnDscription" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DocNum" msprop:Generator_UserColumnName="DocNum" msprop:Generator_ColumnPropNameInTable="DocNumColumn" msprop:Generator_ColumnPropNameInRow="DocNum" msprop:Generator_ColumnVarNameInTable="columnDocNum" type="xs:int" />
+              <xs:element name="CardCode" msprop:Generator_UserColumnName="CardCode" msprop:Generator_ColumnPropNameInTable="CardCodeColumn" msprop:Generator_ColumnPropNameInRow="CardCode" msprop:Generator_ColumnVarNameInTable="columnCardCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CardName" msprop:Generator_UserColumnName="CardName" msprop:Generator_ColumnPropNameInTable="CardNameColumn" msprop:Generator_ColumnPropNameInRow="CardName" msprop:Generator_ColumnVarNameInTable="columnCardName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ItemCode" msprop:Generator_UserColumnName="ItemCode" msprop:Generator_ColumnPropNameInTable="ItemCodeColumn" msprop:Generator_ColumnPropNameInRow="ItemCode" msprop:Generator_ColumnVarNameInTable="columnItemCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Quantity" msprop:Generator_UserColumnName="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" type="xs:decimal" minOccurs="0" />
+              <xs:element name="OpenQty" msprop:Generator_UserColumnName="OpenQty" msprop:Generator_ColumnPropNameInTable="OpenQtyColumn" msprop:Generator_ColumnPropNameInRow="OpenQty" msprop:Generator_ColumnVarNameInTable="columnOpenQty" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_entregaslotesdisponibles" msprop:Generator_RowEvHandlerName="vw_entregaslotesdisponiblesRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_entregaslotesdisponiblesRowDeleted" msprop:Generator_RowDeletingName="vw_entregaslotesdisponiblesRowDeleting" msprop:Generator_RowEvArgName="vw_entregaslotesdisponiblesRowChangeEvent" msprop:Generator_RowChangedName="vw_entregaslotesdisponiblesRowChanged" msprop:Generator_TablePropName="vw_entregaslotesdisponibles" msprop:Generator_UserTableName="vw_entregaslotesdisponibles" msprop:Generator_RowChangingName="vw_entregaslotesdisponiblesRowChanging" msprop:Generator_RowClassName="vw_entregaslotesdisponiblesRow" msprop:Generator_TableClassName="vw_entregaslotesdisponiblesDataTable" msprop:Generator_TableVarName="tablevw_entregaslotesdisponibles">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Codigo" msprop:Generator_UserColumnName="Codigo" msprop:Generator_ColumnPropNameInTable="CodigoColumn" msprop:Generator_ColumnPropNameInRow="Codigo" msprop:Generator_ColumnVarNameInTable="columnCodigo">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Descripcion" msprop:Generator_UserColumnName="Descripcion" msprop:Generator_ColumnPropNameInTable="DescripcionColumn" msprop:Generator_ColumnPropNameInRow="Descripcion" msprop:Generator_ColumnVarNameInTable="columnDescripcion" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Lote" msprop:Generator_UserColumnName="Lote" msprop:Generator_ColumnPropNameInTable="LoteColumn" msprop:Generator_ColumnPropNameInRow="Lote" msprop:Generator_ColumnVarNameInTable="columnLote" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="32" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Cantidad" msprop:Generator_UserColumnName="Cantidad" msprop:Generator_ColumnPropNameInTable="CantidadColumn" msprop:Generator_ColumnPropNameInRow="Cantidad" msprop:Generator_ColumnVarNameInTable="columnCantidad" type="xs:decimal" minOccurs="0" />
+              <xs:element name="FechaVencimiento" msdata:ReadOnly="true" msprop:Generator_UserColumnName="FechaVencimiento" msprop:Generator_ColumnPropNameInTable="FechaVencimientoColumn" msprop:Generator_ColumnPropNameInRow="FechaVencimiento" msprop:Generator_ColumnVarNameInTable="columnFechaVencimiento" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="FechaIngreso" msdata:ReadOnly="true" msprop:Generator_UserColumnName="FechaIngreso" msprop:Generator_ColumnPropNameInTable="FechaIngresoColumn" msprop:Generator_ColumnPropNameInRow="FechaIngreso" msprop:Generator_ColumnVarNameInTable="columnFechaIngreso" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="dias" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="diasColumn" msprop:Generator_ColumnPropNameInRow="dias" msprop:Generator_UserColumnName="dias" msprop:Generator_ColumnVarNameInTable="columndias" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_entregasdevoluciones" msprop:Generator_RowEvHandlerName="vw_entregasdevolucionesRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_entregasdevolucionesRowDeleted" msprop:Generator_RowDeletingName="vw_entregasdevolucionesRowDeleting" msprop:Generator_RowEvArgName="vw_entregasdevolucionesRowChangeEvent" msprop:Generator_RowChangedName="vw_entregasdevolucionesRowChanged" msprop:Generator_TablePropName="vw_entregasdevoluciones" msprop:Generator_UserTableName="vw_entregasdevoluciones" msprop:Generator_RowChangingName="vw_entregasdevolucionesRowChanging" msprop:Generator_RowClassName="vw_entregasdevolucionesRow" msprop:Generator_TableClassName="vw_entregasdevolucionesDataTable" msprop:Generator_TableVarName="tablevw_entregasdevoluciones">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DocEntry" msprop:Generator_ColumnPropNameInTable="DocEntryColumn" msprop:Generator_ColumnPropNameInRow="DocEntry" msprop:Generator_UserColumnName="DocEntry" msprop:Generator_ColumnVarNameInTable="columnDocEntry" type="xs:int" />
+              <xs:element name="Ubicacion" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="UbicacionColumn" msprop:Generator_ColumnPropNameInRow="Ubicacion" msprop:Generator_UserColumnName="Ubicacion" msprop:Generator_ColumnVarNameInTable="columnUbicacion" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_UserColumnName="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ItemCode" msprop:Generator_ColumnPropNameInTable="ItemCodeColumn" msprop:Generator_ColumnPropNameInRow="ItemCode" msprop:Generator_UserColumnName="ItemCode" msprop:Generator_ColumnVarNameInTable="columnItemCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Dscription" msprop:Generator_ColumnPropNameInTable="DscriptionColumn" msprop:Generator_ColumnPropNameInRow="Dscription" msprop:Generator_UserColumnName="Dscription" msprop:Generator_ColumnVarNameInTable="columnDscription" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Existencia" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="ExistenciaColumn" msprop:Generator_ColumnPropNameInRow="Existencia" msprop:Generator_UserColumnName="Existencia" msprop:Generator_ColumnVarNameInTable="columnExistencia" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Devuelto" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInTable="DevueltoColumn" msprop:Generator_ColumnPropNameInRow="Devuelto" msprop:Generator_UserColumnName="Devuelto" msprop:Generator_ColumnVarNameInTable="columnDevuelto" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PorDevolver" msprop:Generator_ColumnPropNameInTable="PorDevolverColumn" msprop:Generator_ColumnPropNameInRow="PorDevolver" msprop:Generator_UserColumnName="PorDevolver" msprop:Generator_ColumnVarNameInTable="columnPorDevolver" type="xs:decimal" minOccurs="0" />
+              <xs:element name="u_baseentry" msprop:Generator_ColumnPropNameInTable="u_baseentryColumn" msprop:Generator_ColumnPropNameInRow="u_baseentry" msprop:Generator_UserColumnName="u_baseentry" msprop:Generator_ColumnVarNameInTable="columnu_baseentry" type="xs:int" minOccurs="0" />
+              <xs:element name="LineNum" msprop:Generator_ColumnPropNameInTable="LineNumColumn" msprop:Generator_ColumnPropNameInRow="LineNum" msprop:Generator_UserColumnName="LineNum" msprop:Generator_ColumnVarNameInTable="columnLineNum" type="xs:int" />
+              <xs:element name="LineStatus" msprop:Generator_ColumnPropNameInTable="LineStatusColumn" msprop:Generator_ColumnPropNameInRow="LineStatus" msprop:Generator_UserColumnName="LineStatus" msprop:Generator_ColumnVarNameInTable="columnLineStatus" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="baseline" msprop:Generator_ColumnPropNameInTable="baselineColumn" msprop:Generator_ColumnPropNameInRow="baseline" msprop:Generator_UserColumnName="baseline" msprop:Generator_ColumnVarNameInTable="columnbaseline" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_entregasoitm" msprop:Generator_RowEvHandlerName="vw_entregasoitmRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_entregasoitmRowDeleted" msprop:Generator_RowDeletingName="vw_entregasoitmRowDeleting" msprop:Generator_RowEvArgName="vw_entregasoitmRowChangeEvent" msprop:Generator_RowChangedName="vw_entregasoitmRowChanged" msprop:Generator_TablePropName="vw_entregasoitm" msprop:Generator_UserTableName="vw_entregasoitm" msprop:Generator_RowChangingName="vw_entregasoitmRowChanging" msprop:Generator_RowClassName="vw_entregasoitmRow" msprop:Generator_TableClassName="vw_entregasoitmDataTable" msprop:Generator_TableVarName="tablevw_entregasoitm">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ItemCode" msprop:Generator_UserColumnName="ItemCode" msprop:Generator_ColumnPropNameInTable="ItemCodeColumn" msprop:Generator_ColumnPropNameInRow="ItemCode" msprop:Generator_ColumnVarNameInTable="columnItemCode">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ItemName" msprop:Generator_UserColumnName="ItemName" msprop:Generator_ColumnPropNameInTable="ItemNameColumn" msprop:Generator_ColumnPropNameInRow="ItemName" msprop:Generator_ColumnVarNameInTable="columnItemName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PurpackUn" msdata:ReadOnly="true" msprop:Generator_UserColumnName="PurpackUn" msprop:Generator_ColumnPropNameInTable="PurpackUnColumn" msprop:Generator_ColumnPropNameInRow="PurpackUn" msprop:Generator_ColumnVarNameInTable="columnPurpackUn" type="xs:decimal" minOccurs="0" />
+              <xs:element name="BuyUnitMsr" msdata:ReadOnly="true" msprop:Generator_UserColumnName="BuyUnitMsr" msprop:Generator_ColumnPropNameInTable="BuyUnitMsrColumn" msprop:Generator_ColumnPropNameInRow="BuyUnitMsr" msprop:Generator_ColumnVarNameInTable="columnBuyUnitMsr" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Bvolume" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Bvolume" msprop:Generator_ColumnPropNameInTable="BvolumeColumn" msprop:Generator_ColumnPropNameInRow="Bvolume" msprop:Generator_ColumnVarNameInTable="columnBvolume" type="xs:decimal" minOccurs="0" />
+              <xs:element name="BWeight1" msdata:ReadOnly="true" msprop:Generator_UserColumnName="BWeight1" msprop:Generator_ColumnPropNameInTable="BWeight1Column" msprop:Generator_ColumnPropNameInRow="BWeight1" msprop:Generator_ColumnVarNameInTable="columnBWeight1" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Cardcode" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Cardcode" msprop:Generator_ColumnPropNameInTable="CardcodeColumn" msprop:Generator_ColumnPropNameInRow="Cardcode" msprop:Generator_ColumnVarNameInTable="columnCardcode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LstEvlPric" msdata:ReadOnly="true" msprop:Generator_UserColumnName="LstEvlPric" msprop:Generator_ColumnPropNameInTable="LstEvlPricColumn" msprop:Generator_ColumnPropNameInRow="LstEvlPric" msprop:Generator_ColumnVarNameInTable="columnLstEvlPric" type="xs:decimal" minOccurs="0" />
+              <xs:element name="cuenta" msdata:ReadOnly="true" msprop:Generator_UserColumnName="cuenta" msprop:Generator_ColumnPropNameInTable="cuentaColumn" msprop:Generator_ColumnPropNameInRow="cuenta" msprop:Generator_ColumnVarNameInTable="columncuenta" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Proveedor" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Proveedor" msprop:Generator_ColumnPropNameInTable="ProveedorColumn" msprop:Generator_ColumnPropNameInRow="Proveedor" msprop:Generator_ColumnVarNameInTable="columnProveedor" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BatchNum" msprop:Generator_UserColumnName="BatchNum" msprop:Generator_ColumnPropNameInTable="BatchNumColumn" msprop:Generator_ColumnPropNameInRow="BatchNum" msprop:Generator_ColumnVarNameInTable="columnBatchNum" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="32" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Quantity" msprop:Generator_UserColumnName="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" type="xs:decimal" minOccurs="0" />
+              <xs:element name="expdate" msdata:ReadOnly="true" msprop:Generator_UserColumnName="expdate" msprop:Generator_ColumnPropNameInTable="expdateColumn" msprop:Generator_ColumnPropNameInRow="expdate" msprop:Generator_ColumnVarNameInTable="columnexpdate" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_entradaspesovolumen" msprop:Generator_RowEvHandlerName="vw_entradaspesovolumenRowChangeEventHandler" msprop:Generator_RowDeletedName="vw_entradaspesovolumenRowDeleted" msprop:Generator_RowDeletingName="vw_entradaspesovolumenRowDeleting" msprop:Generator_RowEvArgName="vw_entradaspesovolumenRowChangeEvent" msprop:Generator_RowChangedName="vw_entradaspesovolumenRowChanged" msprop:Generator_TablePropName="vw_entradaspesovolumen" msprop:Generator_UserTableName="vw_entradaspesovolumen" msprop:Generator_RowChangingName="vw_entradaspesovolumenRowChanging" msprop:Generator_RowClassName="vw_entradaspesovolumenRow" msprop:Generator_TableClassName="vw_entradaspesovolumenDataTable" msprop:Generator_TableVarName="tablevw_entradaspesovolumen">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DocDate" msprop:Generator_UserColumnName="DocDate" msprop:Generator_ColumnPropNameInTable="DocDateColumn" msprop:Generator_ColumnPropNameInRow="DocDate" msprop:Generator_ColumnVarNameInTable="columnDocDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="DocEntry" msprop:Generator_UserColumnName="DocEntry" msprop:Generator_ColumnPropNameInTable="DocEntryColumn" msprop:Generator_ColumnPropNameInRow="DocEntry" msprop:Generator_ColumnVarNameInTable="columnDocEntry" type="xs:int" />
+              <xs:element name="DocNum" msprop:Generator_UserColumnName="DocNum" msprop:Generator_ColumnPropNameInTable="DocNumColumn" msprop:Generator_ColumnPropNameInRow="DocNum" msprop:Generator_ColumnVarNameInTable="columnDocNum" type="xs:int" />
+              <xs:element name="CardCode" msprop:Generator_UserColumnName="CardCode" msprop:Generator_ColumnPropNameInTable="CardCodeColumn" msprop:Generator_ColumnPropNameInRow="CardCode" msprop:Generator_ColumnVarNameInTable="columnCardCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CardName" msprop:Generator_UserColumnName="CardName" msprop:Generator_ColumnPropNameInTable="CardNameColumn" msprop:Generator_ColumnPropNameInRow="CardName" msprop:Generator_ColumnVarNameInTable="columnCardName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="U_puerta" msprop:Generator_UserColumnName="U_puerta" msprop:Generator_ColumnPropNameInTable="U_puertaColumn" msprop:Generator_ColumnPropNameInRow="U_puerta" msprop:Generator_ColumnVarNameInTable="columnU_puerta" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="peso" msdata:ReadOnly="true" msprop:Generator_UserColumnName="peso" msprop:Generator_ColumnPropNameInTable="pesoColumn" msprop:Generator_ColumnPropNameInRow="peso" msprop:Generator_ColumnVarNameInTable="columnpeso" type="xs:decimal" minOccurs="0" />
+              <xs:element name="volumen" msdata:ReadOnly="true" msprop:Generator_UserColumnName="volumen" msprop:Generator_ColumnPropNameInTable="volumenColumn" msprop:Generator_ColumnPropNameInRow="volumen" msprop:Generator_ColumnVarNameInTable="columnvolumen" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Bultos" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Bultos" msprop:Generator_ColumnPropNameInTable="BultosColumn" msprop:Generator_ColumnPropNameInRow="Bultos" msprop:Generator_ColumnVarNameInTable="columnBultos" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Surtido" msdata:ReadOnly="true" msprop:Generator_UserColumnName="Surtido" msprop:Generator_ColumnPropNameInTable="SurtidoColumn" msprop:Generator_ColumnPropNameInRow="Surtido" msprop:Generator_ColumnVarNameInTable="columnSurtido" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Importe" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Importe" msprop:Generator_ColumnPropNameInTable="ImporteColumn" msprop:Generator_ColumnVarNameInTable="columnImporte" msprop:Generator_UserColumnName="Importe" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="_x0040_DID08" msprop:Generator_RowEvHandlerName="__DID08RowChangeEventHandler" msprop:Generator_RowDeletedName="__DID08RowDeleted" msprop:Generator_RowDeletingName="__DID08RowDeleting" msprop:Generator_RowEvArgName="__DID08RowChangeEvent" msprop:Generator_RowChangedName="__DID08RowChanged" msprop:Generator_TablePropName="__DID08" msprop:Generator_UserTableName="@DID08" msprop:Generator_RowChangingName="__DID08RowChanging" msprop:Generator_RowClassName="__DID08Row" msprop:Generator_TableClassName="__DID08DataTable" msprop:Generator_TableVarName="_table_DID08">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="code" msprop:Generator_ColumnPropNameInTable="codeColumn" msprop:Generator_ColumnPropNameInRow="code" msprop:Generator_UserColumnName="code" msprop:Generator_ColumnVarNameInTable="columncode">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="8" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:vw_entregaspedidos" />
+      <xs:field xpath="mstns:DocEntry" />
+    </xs:unique>
+    <xs:unique name="vw_entregasnotasdeingreso_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:vw_entregasnotasdeingreso" />
+      <xs:field xpath="mstns:DocEntry" />
+    </xs:unique>
+    <xs:unique name="vw_entregasingresopedidos_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:vw_entregasingresopedidos" />
+      <xs:field xpath="mstns:DocEntry" />
+      <xs:field xpath="mstns:LineNum" />
+    </xs:unique>
+    <xs:unique name="vw_entregasdevoluciones_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:vw_entregasdevoluciones" />
+      <xs:field xpath="mstns:DocEntry" />
+      <xs:field xpath="mstns:LineNum" />
+    </xs:unique>
+    <xs:unique name="vw_entradaspesovolumen_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:vw_entradaspesovolumen" />
+      <xs:field xpath="mstns:DocEntry" />
+    </xs:unique>
+    <xs:unique name="_x0040_DID08_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:_x0040_DID08" />
+      <xs:field xpath="mstns:code" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>
